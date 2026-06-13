@@ -1,0 +1,9 @@
+.DS_Store
+.pnpm-store/
+__pycache__/
+*.py[cod]
+bin/*
+!bin/
+!bin/git
+!bin/rm
+skills/.system/
